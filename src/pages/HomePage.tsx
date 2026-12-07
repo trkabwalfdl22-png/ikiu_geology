@@ -15,6 +15,7 @@ import { ResilientImage } from '../components/ResilientImage';
 import { AdvisorCard, MemberCard } from '../components/MemberCards';
 import { HomeNewsPortal } from '../components/HomeNewsPortal';
 import { ProfessorCard } from '../components/ProfessorCard';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 interface HomePageProps {
   onNavigate: (route: SectionRoute) => void;
@@ -27,7 +28,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       <section className="relative bg-[#0B1B36] text-white overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="/src/assets/images/hero_alborz_geology_1796667280894.jpg"
+            src={resolveAssetUrl('/src/assets/images/hero_alborz_geology_1796667280894.jpg')}
             alt="چشم‌انداز زمین‌شناسی البرز"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-40"

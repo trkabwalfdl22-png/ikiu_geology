@@ -9,13 +9,14 @@ import {
   Linkedin,
 } from 'lucide-react';
 import { SITE_INFO, type SectionRoute } from '../data/siteData';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 // نشان دانشگاه (جایگاه رسمی قابل جایگزینی با تصویر لوگوی دانشگاه)
 export const UniversityCrest: React.FC<{ className?: string }> = ({ className = 'w-12 h-12' }) => {
   if (SITE_INFO.universityLogoUrl) {
     return (
       <img
-        src={SITE_INFO.universityLogoUrl}
+        src={resolveAssetUrl(SITE_INFO.universityLogoUrl)}
         alt="لوگوی دانشگاه بین‌المللی امام خمینی (ره)"
         referrerPolicy="no-referrer"
         className={`${className} object-contain rounded-lg bg-white/95 p-1`}
@@ -41,7 +42,7 @@ export const AssociationCrest: React.FC<{ className?: string }> = ({ className =
   if (SITE_INFO.associationLogoUrl) {
     return (
       <img
-        src={SITE_INFO.associationLogoUrl}
+        src={resolveAssetUrl(SITE_INFO.associationLogoUrl)}
         alt="لوگوی انجمن علمی زمین‌شناسی دانشگاه بین‌المللی امام خمینی (ره)"
         referrerPolicy="no-referrer"
         className={`${className} object-contain rounded-xl bg-white p-1 border border-[#C89B3C]/70 shadow-sm shrink-0`}

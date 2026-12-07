@@ -4,8 +4,14 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({ command }) => {
+  const GITHUB_PAGES_BASE = '/geology-ikiu/';
+
   return {
+    base: command === 'build' ? GITHUB_PAGES_BASE : '/',
+    build: {
+      outDir: 'dist',
+    },
     plugins: [
       react(),
       tailwindcss(),

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Compass, Layers, User } from 'lucide-react';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 interface ResilientImageProps {
   src?: string;
@@ -18,7 +19,9 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
 }) => {
   const [errored, setErrored] = useState(false);
 
-  if (!src || errored) {
+  const resolvedSrc = resolveAssetUrl(src);
+
+  if (!resolvedSrc || errored) {
     return (
       <div
         className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#0B1B36] via-[#132C54] to-[#1D4E89] text-white/85 p-4 text-center select-none ${className}`}
@@ -41,7 +44,7 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
 
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setErrored(true)}
