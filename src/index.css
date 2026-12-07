@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-geo-navy: #0B1B36;
+  --color-geo-blue: #1D4E89;
+  --color-geo-slate: #334155;
+  --color-geo-gold: #C89B3C;
+  --color-geo-gold-dark: #A67C23;
+  --color-geo-paper: #F8FAFC;
+  --color-geo-ivory: #FBF9F5;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    direction: rtl;
+    text-align: right;
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

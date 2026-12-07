@@ -1,0 +1,6 @@
+{
+  "name": "GeoPortal | ژئوپورتال — انجمن علمی علوم زمین IKIU",
+  "description": "دروازه‌ای به دنیای شگفت‌انگیز زمین؛ وب‌سایت رسمی انجمن علمی علوم زمین دانشگاه بین‌المللی امام خمینی (ره) قزوین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
