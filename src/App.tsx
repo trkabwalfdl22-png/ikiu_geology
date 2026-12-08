@@ -8,7 +8,6 @@ import { MineralogyPage, PaleontologyPage } from './pages/SpecialtiesPages';
 import { ResourcesPage } from './pages/ResourcesPage';
 import { MediaPage, NewsPage, TripsPage } from './pages/NewsTripsMediaPages';
 import { ContactPage } from './pages/ContactPage';
-import { TestSimpleBanner } from './components/TestSimpleBanner';
 
 const VALID_ROUTES: SectionRoute[] = [
   'home',
@@ -74,7 +73,6 @@ export default function App() {
 
   return (
     <SiteLayout currentRoute={route} onNavigate={navigate}>
-      <TestSimpleBanner />
       {renderPage()}
     </SiteLayout>
   );
