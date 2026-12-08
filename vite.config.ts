@@ -5,7 +5,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(({ command }) => {
-  const GITHUB_PAGES_BASE = '/-/';
+  const GITHUB_PAGES_BASE = '/ikiu-geology/';
 
   return {
     base: command === 'build' ? GITHUB_PAGES_BASE : '/',
